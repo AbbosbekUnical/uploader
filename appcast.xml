@@ -5,13 +5,13 @@
         <description>Most recent updates</description>
         <language>en</language>
         <item>
-            <title>Version 3.17.16</title>
-            <pubDate>Wed, 02 Dec 2026 16:47:24 +0000</pubDate>
-            <enclosure url="https://github.com/AbbosbekUnical/uploader/releases/download/bifoza-v3.17.16/bifoza_3.17.16.exe"
-                       sparkle:dsaSignature="MD0CHFXZPa2gcgSzkNjcNO++8G0+J0snoi8lpmpf/mICHQCbTzCSnyEqi+16LYNXAvSWq+tX2AbVxzWYGHkK"
-                       sparkle:version="3.17.16+183"
+            <title>Version 3.17.17</title>
+            <pubDate>Thu, 03 Dec 2026 06:45:02 +0000</pubDate>
+            <enclosure url="https://github.com/AbbosbekUnical/uploader/releases/download/bifoza-v3.17.17/bifoza_3.17.17.exe"
+                       sparkle:dsaSignature="MD0CHQCWSw9/5bc4Ta2IPWfBuSig7DdkiGTqfxDTqnoDAhxX0cRMk0qJtU5YPkeXnVBRQjhxfmoJpST/8kDA"
+                       sparkle:version="3.17.17+184"
                        sparkle:os="windows"
-                       length="55741680"
+                       length="55745212"
                        type="application/octet-stream" />
         </item>
     </channel>
