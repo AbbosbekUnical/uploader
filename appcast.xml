@@ -5,13 +5,13 @@
         <description>Most recent updates</description>
         <language>en</language>
         <item>
-            <title>Version 3.17.20</title>
-            <pubDate>Wed, 09 Dec 2026 06:46:30 +0000</pubDate>
-            <enclosure url="https://github.com/AbbosbekUnical/uploader/releases/download/bito-v3.17.20/bito_3.17.20.exe"
-                       sparkle:dsaSignature="MDsCGxs2pKZCGrCDUgcSn9ROZzABmlRpGUOT3qC7QwIcHGSpRk89v1eROtAiU6rxTRfopvi6Xvg26jWjoA=="
-                       sparkle:version="3.17.20+187"
+            <title>Version 3.17.21</title>
+            <pubDate>Wed, 09 Dec 2026 09:58:18 +0000</pubDate>
+            <enclosure url="https://github.com/AbbosbekUnical/uploader/releases/download/bito-v3.17.21/bito_3.17.21.exe"
+                       sparkle:dsaSignature="MD0CHBP6FUr8bn44UFP1V6D5evw9eigVjSIC3uqv2QoCHQC0F3qPqcHRQgSmAwt6NrQ8Erp+Zl3gP/oG4LxE"
+                       sparkle:version="3.17.21+188"
                        sparkle:os="windows"
-                       length="55481321"
+                       length="55486225"
                        type="application/octet-stream" />
         </item>
     </channel>
