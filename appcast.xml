@@ -5,13 +5,13 @@
         <description>Most recent updates</description>
         <language>en</language>
         <item>
-            <title>Version 3.17.25</title>
-            <pubDate>Mon, 14 Dec 2026 09:40:21 +0000</pubDate>
-            <enclosure url="https://github.com/AbbosbekUnical/uploader/releases/download/bito-kkm-v3.17.25/bito_3.17.25.exe"
-                       sparkle:dsaSignature="MD0CHER/fv4Qa76uXw3zTL+iAShCvg2A6iiSH+60ZH4CHQCA75WUFlTC5IGitMdEybjp51vEEk1z4Fm3swMz"
-                       sparkle:version="3.17.25+192"
+            <title>Version 3.17.27</title>
+            <pubDate>Wed, 16 Dec 2026 06:08:29 +0000</pubDate>
+            <enclosure url="https://github.com/AbbosbekUnical/uploader/releases/download/bito-kkm-v3.17.27/bito_3.17.27.exe"
+                       sparkle:dsaSignature="MD0CHQCjD7/hspvYlYxPWIoIklEUFGUbwJT9VeZobQ2AAhwoIB/u+YWWk3TMDBFz+lo+mZI1v5lHEVQ3wLre"
+                       sparkle:version="3.17.27+194"
                        sparkle:os="windows"
-                       length="55716098"
+                       length="55721408"
                        type="application/octet-stream" />
         </item>
     </channel>
