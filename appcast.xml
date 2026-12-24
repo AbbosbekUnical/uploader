@@ -5,13 +5,13 @@
         <description>Most recent updates</description>
         <language>en</language>
         <item>
-            <title>Version 1.7.33</title>
-            <pubDate>Thu, 24 Dec 2026 11:04:45 +0000</pubDate>
-            <enclosure url="https://github.com/AbbosbekUnical/uploader/releases/download/robosell-v1.7.33/robosell_1.7.33.exe"
-                       sparkle:dsaSignature="MDwCHBC3B26u+onyjNNgak0vwx32PdAbnKnsDIw9DgICHHVckQqxNlI+e0IgLzCBlmpNBQFmygCEN0UPupo="
-                       sparkle:version="1.7.33+56"
+            <title>Version 1.7.34</title>
+            <pubDate>Thu, 24 Dec 2026 14:11:13 +0000</pubDate>
+            <enclosure url="https://github.com/AbbosbekUnical/uploader/releases/download/robosell-v1.7.34/robosell_1.7.34.exe"
+                       sparkle:dsaSignature="MDwCHAetmNjsDEs5Fh2UJ5h0/q8Q0eo9KHJbpa3aOO0CHFv8ygAXAuFfvG158Fgh+vfMb0BeNUgIEZnKJgc="
+                       sparkle:version="1.7.34+57"
                        sparkle:os="windows"
-                       length="55742677"
+                       length="55746556"
                        type="application/octet-stream" />
         </item>
     </channel>
